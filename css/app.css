@@ -129,6 +129,15 @@ svg.i, .icon-btn svg { width: 18px; height: 18px; flex: none; }
 body:not([data-route="home"]) .nav-links { display: none; }
 body:not([data-route="home"]) .nav-flow { display: flex; }
 body[data-route="brief"] .nav-cta, body[data-route="studio"] .nav-cta { display: none; }
+/* Buy me a coffee: labelled button on the home page, icon only elsewhere */
+.bmc { background: #FFDD00; border-color: #FFDD00; color: #1D2226; }
+.bmc:hover { background: #FFE53D; border-color: #FFE53D; }
+body:not([data-route="home"]) .bmc { width: 36px; height: 36px; padding: 0; gap: 0; }
+body:not([data-route="home"]) .bmc-label { display: none; }
+@media (max-width: 760px) {
+  .bmc { width: 36px; height: 36px; padding: 0; gap: 0; }
+  .bmc-label { display: none; }
+}
 
 /* ── title block (signature) ─────────────────────────────── */
 .sheet { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 10px; overflow: hidden; }
